@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 410" width="1200" height="410" role="img" aria-label="Night Circuit. Aritra Bhattacherjee. A turquoise racing coupe on a mountain road at sunset.">
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#091331"/><stop offset=".45" stop-color="#40377b"/><stop offset=".67" stop-color="#f56b69"/></linearGradient>
+<linearGradient id="sun" x2="0" y2="1"><stop stop-color="#fff3a3"/><stop offset="1" stop-color="#ff7450"/></linearGradient>
+<clipPath id="disc"><circle cx="907" cy="178" r="139"/></clipPath>
+<linearGradient id="shade"><stop stop-color="#080f27"/><stop offset=".7" stop-color="#080f27" stop-opacity="0"/></linearGradient>
+</defs>
+<path fill="url(#sky)" d="M0 0H1200V410H0z"/>
+<circle cx="0" cy="0" r="1.8" fill="#d3eaff"/><circle cx="373" cy="17" r="1" fill="#d3eaff"/><circle cx="746" cy="68" r="1" fill="#d3eaff"/><circle cx="1119" cy="153" r="1.8" fill="#d3eaff"/><circle cx="292" cy="110" r="1" fill="#d3eaff"/><circle cx="665" cy="101" r="1" fill="#d3eaff"/><circle cx="1038" cy="126" r="1.8" fill="#d3eaff"/><circle cx="211" cy="23" r="1" fill="#d3eaff"/><circle cx="584" cy="116" r="1" fill="#d3eaff"/><circle cx="957" cy="81" r="1.8" fill="#d3eaff"/><circle cx="130" cy="80" r="1" fill="#d3eaff"/><circle cx="503" cy="113" r="1" fill="#d3eaff"/><circle cx="876" cy="18" r="1.8" fill="#d3eaff"/><circle cx="49" cy="119" r="1" fill="#d3eaff"/><circle cx="422" cy="92" r="1" fill="#d3eaff"/><circle cx="795" cy="99" r="1.8" fill="#d3eaff"/><circle cx="1168" cy="140" r="1" fill="#d3eaff"/><circle cx="341" cy="53" r="1" fill="#d3eaff"/><circle cx="714" cy="0" r="1.8" fill="#d3eaff"/><circle cx="1087" cy="143" r="1" fill="#d3eaff"/><circle cx="260" cy="158" r="1" fill="#d3eaff"/><circle cx="633" cy="45" r="1.8" fill="#d3eaff"/><circle cx="1006" cy="128" r="1" fill="#d3eaff"/><circle cx="179" cy="83" r="1" fill="#d3eaff"/><circle cx="552" cy="72" r="1.8" fill="#d3eaff"/><circle cx="925" cy="95" r="1" fill="#d3eaff"/><circle cx="98" cy="152" r="1" fill="#d3eaff"/><circle cx="471" cy="81" r="1.8" fill="#d3eaff"/><circle cx="844" cy="44" r="1" fill="#d3eaff"/><circle cx="17" cy="41" r="1" fill="#d3eaff"/><circle cx="390" cy="72" r="1.8" fill="#d3eaff"/><circle cx="763" cy="137" r="1" fill="#d3eaff"/><circle cx="1136" cy="74" r="1" fill="#d3eaff"/><circle cx="309" cy="45" r="1.8" fill="#d3eaff"/><circle cx="682" cy="50" r="1" fill="#d3eaff"/><circle cx="1055" cy="89" r="1" fill="#d3eaff"/><circle cx="228" cy="0" r="1.8" fill="#d3eaff"/><circle cx="601" cy="107" r="1" fill="#d3eaff"/><circle cx="974" cy="86" r="1" fill="#d3eaff"/><circle cx="147" cy="99" r="1.8" fill="#d3eaff"/><circle cx="520" cy="146" r="1" fill="#d3eaff"/><circle cx="893" cy="65" r="1" fill="#d3eaff"/><circle cx="66" cy="18" r="1.8" fill="#d3eaff"/><circle cx="439" cy="5" r="1" fill="#d3eaff"/><circle cx="812" cy="26" r="1" fill="#d3eaff"/><circle cx="1185" cy="81" r="1.8" fill="#d3eaff"/><circle cx="358" cy="8" r="1" fill="#d3eaff"/><circle cx="731" cy="131" r="1" fill="#d3eaff"/><circle cx="1104" cy="126" r="1.8" fill="#d3eaff"/><circle cx="277" cy="155" r="1" fill="#d3eaff"/><circle cx="650" cy="56" r="1" fill="#d3eaff"/><circle cx="1023" cy="153" r="1.8" fill="#d3eaff"/><circle cx="196" cy="122" r="1" fill="#d3eaff"/><circle cx="569" cy="125" r="1" fill="#d3eaff"/><circle cx="942" cy="0" r="1.8" fill="#d3eaff"/><circle cx="115" cy="71" r="1" fill="#d3eaff"/><circle cx="488" cy="14" r="1" fill="#d3eaff"/><circle cx="861" cy="153" r="1.8" fill="#d3eaff"/><circle cx="34" cy="2" r="1" fill="#d3eaff"/><circle cx="407" cy="47" r="1" fill="#d3eaff"/><circle cx="780" cy="126" r="1.8" fill="#d3eaff"/><circle cx="1153" cy="77" r="1" fill="#d3eaff"/><circle cx="326" cy="62" r="1" fill="#d3eaff"/><circle cx="699" cy="81" r="1.8" fill="#d3eaff"/><circle cx="1072" cy="134" r="1" fill="#d3eaff"/><circle cx="245" cy="59" r="1" fill="#d3eaff"/>
+<path clip-path="url(#disc)" fill="url(#sun)" d="M760 30h300v110H760zM760 143h300v14H760zM760 159h300v13H760zM760 175h300v12H760zM760 191h300v11H760zM760 207h300v10H760zM760 223h300v9H760zM760 239h300v8H760zM760 255h300v7H760zM760 271h300v6H760z"/>
+<path fill="#583b79" d="M0 265L530 120l62 60 60-15 100 64 36-20 76 40 105-41 22 7 98-86 45 30 66-39v180H0z"/>
+<path fill="#171c48" d="M0 238L492 155l117 65 16-13 35 17 23-8 115 44 112 2 137-65 30 6 91-68 32-15v290H0z"/>
+<path fill="#090f29" d="M0 265H1200V410H0z"/>
+<path fill="#26284e" d="M822 265H932L1200 342V410H180z"/>
+<path fill="#f79288" d="M820 265h13L280 410H179zM926 265h9l265 63v14z"/>
+<path fill="#aca3c6" d="M866 267h4l-32 15h-8zM805 293h13l-59 30h-23zM693 343h32l-128 67h-68zM902 270h4l53 40h-14zM979 341h22l97 69h-45z"/>
+<path stroke="#fc7685" stroke-width="4" d="M0 310L755 260M975 258L1200 288"/>
+<path fill="url(#shade)" d="M0 0H1200V410H0z"/>
+<g font-family="DejaVu Sans Mono,monospace" font-weight="bold">
+<text x="53" y="62" font-size="20" letter-spacing="4" fill="#65f9dd">P1  /  ARIdevHOBE</text>
+<g transform="translate(54 0) skewX(-10)" font-family="DejaVu Sans,Arial,sans-serif" font-size="100" letter-spacing="-5" font-weight="900"><text x="16" y="164" fill="#fff5dc">NIGHT</text><text x="32" y="257" fill="#5ef6dc">CIRCUIT</text></g>
+<text x="52" y="323" font-size="29" fill="#fff5dc">Aritra Bhattacherjee</text>
+<text x="54" y="361" font-size="18" fill="#b3c0df" letter-spacing="3">FULL STACK  /  APPLIED AI</text>
+</g>
+<g transform="translate(894 300)">
+<ellipse cy="69" rx="205" ry="14" fill="#080d23"/>
+<g id="half"><path fill="#060b1d" d="M0-87h-74l-43 47-48 19-13 31 11 59h43l6-12H0z"/>
+<path fill="#42eed1" d="M0-84h-70l-43 48-46 16-12 27 10 30 61 8H0z"/>
+<path fill="#126986" d="M0-79h-64l-40 43H0z"/>
+<path fill="#101834" d="M0-72h-60l-32 32H0zM-163-18H0v45h-155z"/>
+<path fill="#0996a0" d="M-170 8l14 19H0v13h-142l-18-5zM-118-36l-42 16h103z"/>
+<path fill="#ff395c" d="M-152-9h112l14 20h-118z"/>
+<path fill="#ffd3a6" d="M-146-6h99l4 6h-100z"/>
+<path fill="#070e22" d="M-121-25v-21h-48v-9H0v9h-109v21z"/>
+<path stroke="#f9a47f" stroke-width="3" d="M-171-55H0"/>
+<path fill="#5dfce1" d="M-136-31l-26-4-6-11h26z"/>
+<circle cx="-104" cy="50" r="10" fill="#7ba4bd"/><circle cx="-104" cy="50" r="7" fill="#050c22"/></g>
+<use href="#half" transform="scale(-1 1)"/>
+<rect x="-39" y="21" width="78" height="26" rx="3" fill="#fff4ce"/><text y="40" text-anchor="middle" font-family="monospace" font-weight="bold" font-size="18" fill="#0b1732">ARI 01</text></g></svg>
