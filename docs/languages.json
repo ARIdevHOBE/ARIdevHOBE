@@ -1,0 +1,43 @@
+{
+  "ARIdevHOBE": {
+    "JavaScript": 4295
+  },
+  "Emergency_Resource_Allocotaor": {},
+  "malaxmi-website": {
+    "HTML": 51705,
+    "CSS": 24817,
+    "JavaScript": 9414
+  },
+  "personal-portfolio": {
+    "HTML": 53713,
+    "CSS": 28435,
+    "JavaScript": 3528
+  },
+  "raycon-pc-ecom": {
+    "JavaScript": 104908,
+    "CSS": 49260,
+    "HTML": 2848
+  },
+  "sih-procurement": {
+    "TypeScript": 79685,
+    "HTML": 539,
+    "CSS": 287
+  },
+  "to-do-list": {
+    "JavaScript": 7989,
+    "CSS": 6504,
+    "HTML": 1152
+  },
+  "Vyapar-Mitra": {
+    "TypeScript": 535501,
+    "PLpgSQL": 18672,
+    "CSS": 9554,
+    "JavaScript": 2612,
+    "Dockerfile": 803
+  },
+  "weather-app": {
+    "JavaScript": 35485,
+    "CSS": 18770,
+    "HTML": 12191
+  }
+}
